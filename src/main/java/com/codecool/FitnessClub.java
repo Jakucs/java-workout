@@ -11,7 +11,6 @@ public class FitnessClub {
     }
 
     public void addMembers(Member member){
-        this.members = new ArrayList<>();
         this.members.add(member);
     }
 
